@@ -1,5 +1,3 @@
-# kvk-mini-smtp-dns-p2p
-
 # Mini Email (SMTP) + DNS + P2P System
 
 **Course:** Computer Networks – Week 4 (Application Layer)  
@@ -24,3 +22,20 @@ python smtp_server.py
 
 # Terminal 2 (Client)
 python smtp_client.py
+```
+
+### Milestone 2: Mini DNS
+Open two terminals inside `milestone2_dns/`:
+```bash
+# Terminal 1 (Server)
+python dns_server.py
+
+# Terminal 2 (Client)
+python dns_client.py
+```
+
+### Milestone 3: Mini P2P
+Open one terminal inside `milestone3_p2p/`:
+```bash
+python p2p_sharer.py
+```
