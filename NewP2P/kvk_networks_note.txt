@@ -1,0 +1,4 @@
+Klaipedos valstybine kolegija - Computer Networks Week 4.
+Application Layer Protocols: SMTP, DNS, and BitTorrent P2P.
+This file is split into chunks and shared across 3 peers.
+P2P architecture distributes load instead of using one server.

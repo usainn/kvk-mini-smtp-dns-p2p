@@ -1,0 +1,11 @@
+From: <alice@kvk.lt>
+To: <bob@kvk.lt>
+Date: 2026-12-10 15:08:13
+----------------------------------------
+Subject: Computer Networks Week 4 Test
+From: alice@kvk.lt
+To: bob@kvk.lt
+
+Merhaba Bob,
+Bu mesaj Python socket programlama ile yazilan Mini SMTP istemcisinden gonderildi.
+Iyi calismalar!
